@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patient Registration Form</title>
+  <link rel="stylesheet" type="text/css" href=""> 
+  <style>
+     body {
+      font-family: Arial, sans-serif;
+      background-color: #f1f1f1;
+      padding: 20px;
+    }
+
+    .container1 {
+      position:absolute;
+      display:flex;
+      flex-direction: column;
+      background-color: #fff;
+      padding: 30px;
+      width: 15%;
+      left:10%;
+      margin: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .container2 {
+      position:absolute;
+      background-color: #fff;
+      padding: 30px;
+      width: 40%;
+      left:50%;
+      margin: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="number"]
+    input[type="date"],
+    input[type="email"],
+    input[type="tel"],
+    textarea,
+    select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+    }
+
+    .gender-group {
+      display: flex;
+      gap: 10px;
+      margin-top: 5px;
+    }
+
+    .gender-group label {
+      font-weight: normal;
+    }
+
+    button {
+      width: 100%;
+      background-color: #4CAF50;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      margin-top: 20px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <div class="container1">
+    <h1>Available Bed</h1>
+    {% for record in records%}
+    <p>{{record[0]}}-------{{record[1]}}</p>
+    {%endfor%}
+  </div>
+  <div class="container2">
+    <h2>Patient Registration Form</h2>
+    <form method="POST" action="/allot_bed">
+  <label for="patient_id">Patient ID:</label>
+  <input type="text" id="patient_id" name="patient_id" required><br><br>
+
+  <label for="patient_NAME">Patient name:</label>
+  <input type="text" id="patient_name" name="patient_name" required><br><br>
+
+  <label for="ward_type">Ward Type:</label>
+  <select id="ward_type" name="ward_type" required>
+    <option value="">--Select Ward--</option>
+    <option value="General">General</option>
+    <option value="Semi-Private">Semi-Private</option>
+    <option value="Private">Private</option>
+    <option value="ICU">ICU</option>
+    <option value="NICU">NICU</option>
+    <option value="PICU">PICU</option>
+    <option value="CCU">CCU</option>
+    <option value="MATERNITY">MATERNITY</option>
+    <option value="SURGICAL">SURGICAL</option>
+    <option value="Burn Unit">Burn Unit</option>
+    <OPTION VALUE="Psychiatric">Psychiatric</OPTION>
+    <OPTION VALUE="Orthopedic">Orthopedic</OPTION>
+    <OPTION VALUE="Oncology">Oncology</OPTION>
+    <OPTION VALUE="Dialysis">Dialysis</OPTION>
+    <OPTION VALUE="Neurology">Neurology</OPTION>
+    <OPTION VALUE="Geriatric">Geriatric</OPTION>
+    
+  </select><br><br>
+
+  <label for="room_no">Room Number:</label>
+  <select id="room_no" name="room_no" required>
+    <!-- Populate based on selected ward -->
+  </select><br><br>
+
+  <label for="bed_no">Bed Number:</label>
+  <select id="bed_no" name="bed_no" required>
+    <!-- Populate based on selected room -->
+  </select><br><br>
+
+  <label for="admission_date">Admission Date:</label>
+  <input type="date" id="admission_date" name="admission_date" required><br><br>
+
+  <label for="doctor_id">Doctor In-Charge:</label>
+  <input type="text" id="doctor_id" name="doctor_id"><br><br>
+
+  <label for="notes">Remarks / Notes:</label>
+  <textarea id="notes" name="notes" rows="3"></textarea><br><br>
+
+  <button type="submit" style="cursor: pointer;">Allot Bed</button>
+</form>
+  </div>
+
+</body>
+</html>

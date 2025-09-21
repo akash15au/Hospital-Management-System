@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Patient Reports</title>
+    <style>
+        @media print {
+            .print-btn {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>All Patient Reports</h1>
+        <div style="margin-bottom: 30px;">
+                <div style="display:inline-block; margin:10px;">
+                    <img src="{{ url_for('image', image_id=image_id) }}" width="100%">
+                </div>
+                <br>
+                <button onclick="window.print()" class="print-btn">print</button>
+        </div>
+
+</body>
+</html>

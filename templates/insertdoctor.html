@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Doctor Info Form</title>
+    <style>
+        body {
+      font-family: Arial, sans-serif;
+      background-color: #f1f1f1;
+      padding: 20px;
+    }
+
+    .container {
+      background-color: #fff;
+      padding: 30px;
+      max-width: 60%;
+      margin: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="number"]
+    input[type="date"],
+    input[type="email"],
+    input[type="tel"],
+    textarea,
+    select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+    }
+
+    .gender-group {
+      display: flex;
+      gap: 10px;
+      margin-top: 5px;
+    }
+
+    .gender-group label {
+      font-weight: normal;
+    }
+
+    button {
+      width: 100%;
+      background-color: #4CAF50;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      margin-top: 20px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Insert Doctor Details</h2>
+    <form action="/insert_submit_doctor" method="POST">
+        <input type="text" name="d_name" placeholder="Enter Doctor Name" required>
+        <select id="department" name="d_speciality" required>
+            <option value="">-- Select speciality --</option>
+            <option value="Cardiology">Cardiology </option>
+            <option value="Neurology">Neurology</option>
+            <option value="Orthopedics">Orthopedics</option>
+            <option value="Pediatrics">Pediatrics</option>
+            <option value="Gynecology">Gynecology</option>
+            <option value="Dermatology">Dermatology</option>
+            <option value="Ophthalmology">Ophthalmology</option>
+            <option value="ENT (Ear, Nose, Throat)">ENT (Ear, Nose, Throat)</option>
+            <option value="Radiology">Radiology</option>
+            <option value="Oncology">Oncology</option>
+            <option value="Urology">Urology</option>
+            <option value="Nephrology">Nephrology</option>
+            <option value="Gastroenterology">Gastroenterology</option>
+            <option value="Anesthesiology">Anesthesiology</option>
+            <option value="Emergency">Emergency</option>
+            <option value="Pathology">Pathology</option>
+            <option value="Physiotherapy">Physiotherapy</option>
+            <option value="Psychiatry">Psychiatry</option>
+            <option value="General Surgery">General Surgery</option>
+        </select>
+        <select id="department" name="d_depart_id" required>
+            <option value="">-- Select Department id --</option>
+            <option value="1">Cardiology - 1</option>
+            <option value="2">Neurology - 2</option>
+            <option value="3">Orthopedics - 3</option>
+            <option value="4">Pediatrics - 4</option>
+            <option value="5">Gynecology - 5</option>
+            <option value="6">Dermatology - 6</option>
+            <option value="7">Ophthalmology - 7</option>
+            <option value="8">ENT (Ear, Nose, Throat) -8</option>
+            <option value="9">Radiology - 9</option>
+            <option value="10">Oncology - 10</option>
+            <option value="11">Urology - 11</option>
+            <option value="12">Nephrology - 12</option>
+            <option value="13">Gastroenterology - 13</option>
+            <option value="14">Anesthesiology - 14</option>
+            <option value="15">Emergency - 15</option>
+            <option value="16">Pathology - 16</option>
+            <option value="17">Physiotherapy - 17</option>
+            <option value="18">Psychiatry - 18</option>
+            <option value="19">General Surgery - 19</option>
+        </select>   
+
+        
+
+        <input type="text" name="d_phone" placeholder="Enter Doctor Phone_no" required>
+        <input type="text" name="d_Email" placeholder="Enter Doctor Email" required>
+        <input type="date" name="d_joiningdate" placeholder="Enter time_slot" required>
+        <SELECT name="d_timeslot" placeholder="Enter time slot" required>
+            <option value="">-- Select time slot --</option>
+            <option value="12pm-8pm">12pm-8pm</option>
+            <option value="8pm-4am">8pm-4am</option>
+            <option value="4am-12pm">4am-12pm</option>
+        </SELECT>
+        
+        <input type="text" name="d_degree" placeholder="Enter degree" required>
+        <textarea id="address" name="d_address" rows="3" placeholder="Enter Doctor Address"></textarea>
+
+
+        <button type="submit">Proceed</button>
+    </form>
+</div>
+
+</body>
+</html>

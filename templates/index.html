@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>abc hospital</title>
+    <link rel="stylesheet" type="text/css" href="">
+    <style>
+        .navbar{
+    position: absolute;  
+    top:0%;
+    left:0%;
+    height:5%;
+    width:100%;
+    background-color: #72bdfe;
+    overflow: hidden;
+    display: flex;
+    
+}
+
+.navbar a{
+    margin: 3px;
+    margin-left: 20px;
+    text-decoration: none;
+
+}
+
+.back1{
+    position:absolute;
+    left:0%;
+    top:5%;
+    height:95%;
+    width:100%;
+    background-image: url('../static/background.jpg');
+    background-size: cover;  
+}
+
+.back11{
+    position:relative;
+    left:-5%;
+    height:100%;
+    width:25%;
+    background-image: url('../static/doctor.png');
+    background-size: cover;
+}
+.back12{
+    position:absolute;
+    top:2%;
+    left:21%;
+    height:96%;
+    width:78%;
+    background-color: azure;
+    
+}
+.back121{
+    position:absolute;
+    display:inline-block;
+    flex-direction: column;
+    gap: 10px;
+    top:5%;
+    left:83%;
+    height:95%;
+    width:17%;
+    background-color: rgba(1, 130, 156, 0.838);
+    
+}
+.back1211{
+    position:relative;
+    display:flex;
+    height:8.4%;
+    width:96%;
+    margin: 4px;
+    background-color: white;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+    
+}
+.datetime {
+      font-size: 16px;
+    }
+
+.back122{
+    position:absolute;
+    top:6%;
+    left:8px;
+    height:62%;
+    width:81%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(3,1fr);
+    gap: 5px;
+    background-color: rgba(132, 137, 134, 0.505);
+    padding: 5px;
+    border-radius: 10px;
+    
+}
+.info{
+    background-color: #c6c6f5;
+    border-radius: 10px;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: rgb(211, 211, 250);
+    white-space: normal;       /* Ensures wrapping */
+    word-wrap: break-word;     /* Optional: breaks long words */
+    overflow-wrap: break-word;
+    font-size: 1.3rem;
+    border: 2px solid #000;
+
+}
+.back123{
+    position:absolute;
+    top:72%;
+    left:1%;
+    height:26%;
+    width:43%;
+    background-color: rgba(218, 233, 236, 0.838);
+    border: 2px solid black;
+
+}
+.back124{
+    position:absolute;
+    top:72%;
+    left:45%;
+    height:26%;
+    width:37%;
+    background-color: rgba(218, 233, 236, 0.838);
+    border: 2px solid black;
+
+}
+
+    </style>
+</head>
+<body>
+    <div class="navbar">
+    <a href="#"><img src="../static/logo.png" style="height: 100%;width:100%;"></a>
+    <a href="#"><img src="../static/instalogo.png" style="height: 90%;width:90%;"></a>
+    <a href="#"><img src="../static/twitter.png" style="height: 90%;width:90%;"></a>
+    <a href="#">☎️ +91 9163795552</a>
+    <a href="#">📩 akash15augyy@gmail.com</a>
+    </div>
+    <div class="back1">
+        <div class="back11"></div>
+        <div class="back12">
+           <div class="navbar" style="background-color: rgba(37, 185, 116, 0.789); ">
+            &nbsp;&nbsp;&nbsp;
+            <div id="datetime" class="datetime" style="margin: 5px;"></div>
+            <input type="text" placeholder="search" style="position: relative;left:62%;margin: 5px;border-radius: 5px;">
+            <a href="#" style="position: relative;left:60%;">🔍</a>
+            <a href="#" style="position: relative;left:60%;">☰</a>
+            <a href="#" style="position: relative;left:60%;">⚙️</a>
+            </div> 
+            <div class="back121">
+                <div class="back1211"><a href="/view-doctor">Doctor timeslot</a></div>
+                <div class="back1211"><a href="/shuffle_time">shuffle timeslot</a></div>
+                <div class="back1211"></div>
+                <div class="back1211"></div>
+                <div class="back1211"></div>
+                <div class="back1211"></div>
+                <div class="back1211"></div>
+                <div class="back1211"></div>
+                <div class="back1211"></div>
+                <div class="back1211"></div>
+                <div class="back1211"></div>
+
+
+            </div>
+            <div class="back122">
+
+                <div class="info"><b>✍️<br><a href="patientform">BOOKING</a></b></div>
+                <div class="info"><b>🛌<br>PATIENT INFO</b></div>
+                <div class="info"><b>💉<br><a href="/patientreport">REPORT</a></b></div>
+                <div class="info"><b>🏥<br><a href="/bed_allotment">BED ALLOTMENT</a></b></div>
+                <div class="info"><b>💳<br>PAYMENT</b></div>
+
+                <div class="info"><b>🧑‍⚕️<br><a href="doctorinfo">DOCTOR INFO</a></b></div>
+                <div class="info"><b>👩<br>NURSE INFO</b></div>
+                <div class="info"><b>🧑‍🔧<br>STAFF INFO</b></div>
+                <div class="info"><b>🩸<br>BLOOD BANK</b></div>
+                <div class="info"><b>💊<br>MEDICINE</b></div>
+                
+                
+                
+                <div class="info"><b>📝<br>BIRTH REPORT</b></div>
+                <div class="info"><b>📄<br>DEATH REPORT</b></div>
+                <div class="info"><b>👥<br>MANAGEMENT</b></div>
+                <div class="info"><b>🏪<br>PHARMECY</b></div>
+                <div class="info"><b>🚑 <br>TRANSPORT</b></div>
+                
+            </div>
+            <div class="back123">
+                <h3>&nbsp;&nbsp;&nbsp;&nbsp;NOTICE BOARD</h3>
+                <hr>
+            </div>
+            <div class="back124">
+                <h3>&nbsp;&nbsp;&nbsp;&nbsp;LIST OF HOLIDAYS</h3>
+                <hr>
+                <ul>
+                    {%if holidays%}
+                    {%for i in holidays%}
+                    <li>{{i[0]}}-{{i[1]}}</li>
+                    {%endfor%}
+                    {%else%}
+                    <p>No holidays this month.</p>
+                    {%endif%}
+                </ul>
+            </div>
+
+        </div>
+    </div>
+    <script>
+        function update()
+        {
+            const now=new Date();
+            const date=now.toLocaleString();
+            const time=now.toLocaleString();
+            document.getElementById('datetime').textContent=`${date}`;
+        }
+        setInterval(update, 1000);
+        update();
+
+    </script>
+</body>
+</html>

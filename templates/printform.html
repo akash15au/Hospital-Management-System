@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prescription</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 40px;
+        }
+        .container {
+            border: 2px solid #000;
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .details {
+            margin-bottom: 20px;
+        }
+        .prescription-box {
+            height: 500px;
+            border: 1px dashed #999;
+            padding: 10px;
+        }
+        .print-btn {
+            margin-top: 20px;
+        }
+
+        @media print {
+            .print-btn {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>Hospital Prescription</h2>
+        </div>
+        <div class="details" method="get">
+            <p><strong>Patient id:</strong> {{ patient[0] }}</p>
+            <p><strong>Patient Name:</strong> {{ patient[1] }}</p>
+            <p><strong>Age:</strong> {{ patient[2] }}</p>
+            <p><strong>Gender:</strong> {{ patient[3] }}</p>
+            <p><strong>Department:</strong> {{ patient[9] }}</p>
+            <p><strong>Date:</strong> {{ patient[7]}}</p>
+            <p><strong>Doctor name:</strong></p>
+
+        </div>
+        <div></div>
+
+        <div class="prescription-box">
+            <!-- Doctor will write prescription here -->
+        </div>
+
+        <button onclick="window.print()" class="print-btn">Print Prescription</button>
+        <button onclick="location.href='/'">Go to mainpage</button>
+    </div>
+</body>
+</html>
